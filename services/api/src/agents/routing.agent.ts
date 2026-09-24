@@ -1,0 +1,1 @@
+export const routingAgent = { name: 'Routing Agent', responsibility: 'Read the AI classification, select the correct municipal department, calculate SLA/priority, and assign the active officer for that department.' };

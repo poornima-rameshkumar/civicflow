@@ -1,0 +1,13 @@
+{
+  "name": "civicflow-ai",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix services/api install && npm --prefix apps/web install",
+    "api": "npm --prefix services/api run dev",
+    "web": "npm --prefix apps/web run dev",
+    "dev": "concurrently \"npm run api\" \"npm run web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

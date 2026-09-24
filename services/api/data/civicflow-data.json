@@ -1,0 +1,223 @@
+{
+  "complaints": [
+    {
+      "id": "CF384074",
+      "category": "water",
+      "issue": "Water leakage",
+      "description": "Water leakage",
+      "severity": "low",
+      "department": "Water Department",
+      "slaHours": 8,
+      "priority": "LOW",
+      "status": "RESOLVED",
+      "latitude": 11.1189,
+      "longitude": 77.4141,
+      "imageName": "95ee4a9b068066a986ae110423070799",
+      "imageUrl": "/uploads/95ee4a9b068066a986ae110423070799",
+      "imageUploadedAt": "2026-09-24T20:39:44.074Z",
+      "imageCapturedAt": "2026-09-24T20:39:18.193Z",
+      "createdAt": "2026-09-24T20:39:44.074Z",
+      "updatedAt": "2026-09-24T20:42:19.043Z",
+      "assignedOfficer": "WATER-001",
+      "officerName": "Water Officer",
+      "aiImageCheck": {
+        "relevant": true,
+        "confidence": 0,
+        "reason": "Image AI verification unavailable; manual review required."
+      },
+      "statusHistory": [
+        {
+          "status": "ASSIGNED",
+          "timestamp": "2026-09-24T20:39:44.074Z",
+          "actor": "Routing Agent"
+        },
+        {
+          "status": "IN_PROGRESS",
+          "timestamp": "2026-09-24T20:42:00.245Z",
+          "actor": "WATER-001"
+        },
+        {
+          "status": "RESOLVED",
+          "timestamp": "2026-09-24T20:42:19.043Z",
+          "actor": "WATER-001"
+        }
+      ],
+      "actionTakenAt": "2026-09-24T20:42:00.245Z",
+      "workCompletedAt": "2026-09-24T20:42:19.043Z",
+      "completionImageName": "c314dc03c811aa4241c293f246435f25",
+      "completionImageUrl": "/uploads/c314dc03c811aa4241c293f246435f25",
+      "completionImageUploadedAt": "2026-09-24T20:42:19.043Z"
+    },
+    {
+      "id": "CF914345",
+      "category": "water",
+      "issue": "Water leak",
+      "description": "Water leakage",
+      "severity": "medium",
+      "department": "Water Department",
+      "slaHours": 6,
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "latitude": 11.286035,
+      "longitude": 77.620399,
+      "imageName": "635d166c3af34df4e7fd74b6c2210473",
+      "imageUrl": "/uploads/635d166c3af34df4e7fd74b6c2210473",
+      "imageUploadedAt": "2026-09-24T20:31:54.345Z",
+      "imageCapturedAt": "2026-09-24T20:30:11.872Z",
+      "createdAt": "2026-09-24T20:31:54.345Z",
+      "updatedAt": "2026-09-24T20:32:44.745Z",
+      "assignedOfficer": "WATER-001",
+      "officerName": "Water Officer",
+      "aiImageCheck": {
+        "relevant": true,
+        "confidence": 0.95,
+        "reason": "Shows water visibly leaking from a pipe/valve fitting in an outdoor civic/utility setting."
+      },
+      "statusHistory": [
+        {
+          "status": "ASSIGNED",
+          "timestamp": "2026-09-24T20:31:54.345Z",
+          "actor": "Routing Agent"
+        },
+        {
+          "status": "IN_PROGRESS",
+          "timestamp": "2026-09-24T20:32:44.745Z",
+          "actor": "WATER-001"
+        }
+      ],
+      "actionTakenAt": "2026-09-24T20:32:44.745Z"
+    },
+    {
+      "id": "CF827574",
+      "category": "water",
+      "issue": "Water leakage",
+      "description": "Water leakage",
+      "severity": "high",
+      "department": "Water Department",
+      "slaHours": 3,
+      "priority": "HIGH",
+      "status": "ASSIGNED",
+      "latitude": 11.286035,
+      "longitude": 77.620399,
+      "imageName": "418577b3b17a365308fff3b8adf84056",
+      "imageUrl": "/uploads/418577b3b17a365308fff3b8adf84056",
+      "imageUploadedAt": "2026-09-24T20:30:27.543Z",
+      "imageCapturedAt": "2026-09-24T20:30:11.872Z",
+      "createdAt": "2026-09-24T20:30:27.543Z",
+      "updatedAt": "2026-09-24T20:30:27.543Z",
+      "assignedOfficer": "WATER-001",
+      "officerName": "Water Officer",
+      "aiImageCheck": {
+        "relevant": true,
+        "confidence": 0.95,
+        "reason": "Shows clear water leakage from a pipe in a real-world setting."
+      },
+      "statusHistory": [
+        {
+          "status": "ASSIGNED",
+          "timestamp": "2026-09-24T20:30:27.543Z",
+          "actor": "Routing Agent"
+        }
+      ]
+    }
+  ],
+  "alerts": [],
+  "events": [
+    {
+      "id": "EV1790282539043163",
+      "complaintId": "CF384074",
+      "type": "STATUS_CHANGED",
+      "label": "Status changed to RESOLVED",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:42:19.043Z"
+    },
+    {
+      "id": "EV1790282539043692",
+      "complaintId": "CF384074",
+      "type": "WORK_COMPLETED",
+      "label": "Worker completion photo uploaded and work marked completed",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:42:19.043Z"
+    },
+    {
+      "id": "EV1790282520245320",
+      "complaintId": "CF384074",
+      "type": "STATUS_CHANGED",
+      "label": "Status changed to IN_PROGRESS",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:42:00.245Z"
+    },
+    {
+      "id": "EV179028252024511",
+      "complaintId": "CF384074",
+      "type": "ACTION_TAKEN",
+      "label": "Action taken / work started",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:42:00.245Z"
+    },
+    {
+      "id": "EV1790282384074826",
+      "complaintId": "CF384074",
+      "type": "IMAGE_UPLOADED",
+      "label": "Complaint photo uploaded",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:39:44.074Z"
+    },
+    {
+      "id": "EV1790282384074665",
+      "complaintId": "CF384074",
+      "type": "COMPLAINT_CREATED",
+      "label": "Complaint created and routed",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:39:44.074Z"
+    },
+    {
+      "id": "EV1790281964745697",
+      "complaintId": "CF914345",
+      "type": "STATUS_CHANGED",
+      "label": "Status changed to IN_PROGRESS",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:32:44.745Z"
+    },
+    {
+      "id": "EV1790281964745107",
+      "complaintId": "CF914345",
+      "type": "ACTION_TAKEN",
+      "label": "Action taken / work started",
+      "actor": "WATER-001",
+      "timestamp": "2026-09-24T20:32:44.745Z"
+    },
+    {
+      "id": "EV1790281914345809",
+      "complaintId": "CF914345",
+      "type": "IMAGE_UPLOADED",
+      "label": "Complaint photo uploaded",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:31:54.345Z"
+    },
+    {
+      "id": "EV1790281914345459",
+      "complaintId": "CF914345",
+      "type": "COMPLAINT_CREATED",
+      "label": "Complaint created and routed",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:31:54.345Z"
+    },
+    {
+      "id": "EV1790281827574233",
+      "complaintId": "CF827574",
+      "type": "IMAGE_UPLOADED",
+      "label": "Complaint photo uploaded",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:30:27.543Z"
+    },
+    {
+      "id": "EV1790281827574370",
+      "complaintId": "CF827574",
+      "type": "COMPLAINT_CREATED",
+      "label": "Complaint created and routed",
+      "actor": "Citizen",
+      "timestamp": "2026-09-24T20:30:27.543Z"
+    }
+  ]
+}
