@@ -1,4 +1,4 @@
-# CivicFlow AI — Final Hackathon Execution Project
+# CivicFlow AI — Final 
 
 Agentic AI Community Grievance Resolution Orchestrator.
 
